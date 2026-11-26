@@ -8,7 +8,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Muse êâ OpenMuse](guia/assets/banner.jpg)](https://inematds.github.io/openmuse-vs-muse/guia/)
+[![Muse êâ OpenMuse](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 AnêÂ¡lise comparativa entre o **Meta Muse**, agente pessoal de IA da Meta lanêÂ§ado em 8/set/2026, e o
 **OpenMuse**, alternativa open source da CopilotKit sob licenêÂ§a MIT, com cada afirmaêÂ§êÂ£o checada em
@@ -16,7 +16,7 @@ fonte primêÂ¡ria em 28/09/2026.
 
 ## ê°Å¸ââ Guia
 
-PêÂ¡gina completa (comparaêÂ§êÂ£o, validaêÂ§êÂµes e como rodar o OpenMuse): **https://inematds.github.io/openmuse-vs-muse/guia/**
+PêÂ¡gina completa (comparaêÂ§êÂ£o, validaêÂ§êÂµes e como rodar o OpenMuse): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ## ConteêÂºdo
 
@@ -35,7 +35,7 @@ RepositêÂ³rio comparado: [CopilotKit/openmuse](https://github.com/CopilotKi
 
 ---
 
-AnêÂ¡lise independente êÂ· [INEMA.CLUB](https://inema.club)
+AnêÂ¡lise independente êÂ· [ARCKHÉ AI](https://ARCKHÉ AI)
 
 ---
 
