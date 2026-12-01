@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Muse × OpenMuse](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Muse × OpenMuse](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-openmuse-vs-muse/guia/en/)
 
 Comparative analysis of **Meta Muse**, Meta’s personal AI agent launched on 8/Sept/2026, and
 **OpenMuse**, CopilotKit’s open source alternative under the MIT license, with every claim checked against
@@ -10,7 +10,7 @@ primary sources on 28/09/2026.
 
 ## 📖 Guide
 
-Full page (comparison, validation, and how to run OpenMuse): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full page (comparison, validation, and how to run OpenMuse): **https://linnoff88-dev.github.io/arckhe-openmuse-vs-muse/guia/en/**
 
 ## Contents
 
