@@ -29,4 +29,4 @@ Repositorio comparado: [CopilotKit/openmuse](https://github.com/CopilotKit/openm
 
 ---
 
-Análisis independiente · [ARCKHÉ AI](https://ARCKHÉ AI)
+Análisis independiente · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
